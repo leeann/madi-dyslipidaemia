@@ -1,4 +1,3 @@
-<img width="468" height="94" alt="image" src="https://github.com/user-attachments/assets/c5ee84cc-601d-487d-ad7b-d9e4b0720c06" /># Area deprivation and dyslidaemia
 The code in this repository accompanies the following paper: 
 * Tan L, Mariapun J, Hairi NN. Associations between area-based deprivation and dyslipidaemia outcomes: Evidence from a nationally representative study in Malaysia [Manuscript submitted for publication]. 2026.
 
