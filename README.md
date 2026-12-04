@@ -1,3 +1,5 @@
+# Area deprivation and dyslipidaemia
+
 The code in this repository accompanies the following paper: 
 * Tan L, Mariapun J, Hairi NN. Associations between area-based deprivation and dyslipidaemia outcomes: Evidence from a nationally representative study in Malaysia [Manuscript submitted for publication]. 2026.
 
